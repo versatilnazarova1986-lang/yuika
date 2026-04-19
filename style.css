@@ -40,6 +40,7 @@ a:link {
     color: #7DA642;
     border-radius: 5px;
     margin: 20px;
+    padding: 5px;
 }
 
 a:hover {
@@ -48,4 +49,5 @@ a:hover {
     color: #383D00;
     border-radius: 5px;
     margin: 20px;
+    padding: 5px;
 }
