@@ -39,13 +39,13 @@ a:link {
     background-color: #EAFFCC;
     color: #7DA642;
     border-radius: 5px;
-    margin: 15px;
+    margin: 20px;
 }
 
 a:hover {
     text-decoration: none;
     background-color: #FBFFCC;
-    color: #F0FF37;
+    color: #383D00;
     border-radius: 5px;
-    margin: 15px;
+    margin: 20px;
 }
