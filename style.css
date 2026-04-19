@@ -1,6 +1,6 @@
 body {
     padding: 0;
-    background-color: #fdedf4;
+    background-color: #FFC6E0;
     min-height: 100vh;
     font-family: Arial, sans-serif;
 }
@@ -22,7 +22,7 @@ img {
 }
 
 text {
-    background-color: #b13459;
+    color: #A63166;
 }
 
 h1 {
