@@ -1,6 +1,6 @@
 body {
     padding: 0;
-    background-color: #FFC6E0;
+    background-color: #FFE3F0;
     min-height: 100vh;
     font-family: Arial, sans-serif;
     color: #A63166;
@@ -32,4 +32,10 @@ article div {
     display: flex;
     align-items: center;
     gap: 15px;
+}
+
+a:link {
+    text-decoration: none;
+    background-color: #EAFFCC;
+    color: #7DA642;
 }
